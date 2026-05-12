@@ -1,2 +1,16 @@
-# Airguard-Smart-IoT-based-environmental-and-confined-space-airsafety-system
-AirGuard is an IoT-based environmental and confined space air safety system designed to monitor air quality and detect harmful gases in real time. It helps improve safety by providing continuous monitoring, sensor-based alerts, and live data visualization.
+# air_guard
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
